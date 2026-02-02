@@ -1,16 +1,14 @@
 ## Hi there 👋
 
-<!--
-**Lucca-png/Lucca-png** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am enthusiastic about technology and programming, focusing on:
+💻 software development;
+🐧 Linux;
+🤖 Android;
+🔗 cross-platform integration.
+I am dedicated to creating original projects and to continuous learning, always seeking to thoroughly understand the architecture and technical functioning of the solutions I use.
 
-Here are some ideas to get you started:
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+
+
+
+
